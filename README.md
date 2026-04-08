@@ -130,7 +130,7 @@ Especialista em **ETL/ELT, Lakehouse, modelagem de dados e governança**, com fo
 
 
 ---
-##Resolução 4966 (Bacen)
+## Resolução 4966 (Bacen)
 Provisão de Risco de Crédito: As instituições devem provisionar com base na expectativa de perda, tornando o processo mais preciso e preventivo.
 Classificação de Ativos: Os instrumentos financeiros são divididos em três categorias baseadas no modelo de negócio e fluxo de caixa: Custo Amortizado, Valor Justo por Meio de Outros Resultados Abrangentes (VJORA) e Valor Justo por Meio do Resultado (VJR).
 Renegociações: Traz novos conceitos para tratamento de renegociações e reestruturação de créditos.
