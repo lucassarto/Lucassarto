@@ -116,14 +116,6 @@ Especialista em **ETL/ELT, Lakehouse, modelagem de dados e governança**, com fo
 
 ---
 
-## 📫 Contato
-
-- 📧 lucas_sarto@outlook.com  
-- 📱 (11) 98617-4499  
-- 🔗 https://www.linkedin.com/in/lucas-sarto  
-
----
-
 ## ⚡ Diferenciais
 
 ✔️ Experiência com Big Data  
